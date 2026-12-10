@@ -1,7 +1,7 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-10",
- "message": "",
+ "message": "New quizzes: Science, Creative Studies, Special Paper One and Sport! 🎉",
  "subjects": [
   {"id": "math", "name": "Mental Maths", "icon": "🧮", "color": "#f57c00", "quizzes": [
    {"title": "Adding and Taking Away", "questions": [
@@ -96,12 +96,108 @@
    ]}
   ]},
   {"id": "science", "name": "Science", "icon": "🔬", "color": "#6a1b9a", "quizzes": [
+   {"title": "Plants and Animals", "questions": [
+    {"q": "Which of these is a living thing?", "options": ["A stone", "A goat", "A chair", "A cup"], "answer": "A goat", "explain": "Living things grow, eat, breathe and have young ones. A goat does all of these."},
+    {"q": "Which part of a plant takes in water from the soil?", "options": ["The flower", "The leaves", "The roots", "The fruit"], "answer": "The roots", "explain": "Roots hold the plant in the ground and drink water from the soil."},
+    {"q": "Which part of a plant uses sunlight to make food?", "options": ["The leaves", "The roots", "The seeds", "The stem"], "answer": "The leaves", "explain": "Green leaves use sunlight, air and water to make food for the plant."},
+    {"q": "Which animal gives us milk?", "options": ["A chicken", "A cow", "A fish", "A dog"], "answer": "A cow", "explain": "Cows and goats give us milk."},
+    {"q": "What is a baby frog called?", "options": ["A kitten", "A puppy", "A tadpole", "A chick"], "answer": "A tadpole", "explain": "A tadpole lives in water and grows legs to become a frog."},
+    {"q": "How many legs does an insect have?", "options": ["4", "6", "8", "10"], "answer": "6", "explain": "All insects have 6 legs. A spider has 8 legs, so it is not an insect."},
+    {"q": "Which of these animals lays eggs?", "options": ["A dog", "A goat", "A chicken", "A cat"], "answer": "A chicken", "explain": "Chickens and other birds lay eggs."},
+    {"q": "What do plants need to grow?", "options": ["Water, sunlight and air", "Only sweets", "Only darkness", "Plastic and sand"], "answer": "Water, sunlight and air", "explain": "Plants need water, sunlight and air, and good soil helps too."},
+    {"q": "A cow eats only grass. Animals that eat only plants are called...", "options": ["Herbivores", "Carnivores", "Insects", "Reptiles"], "answer": "Herbivores", "explain": "Herbivores eat only plants. Lions are carnivores because they eat meat."},
+    {"q": "Which of these animals has feathers?", "options": ["A goat", "A fish", "A chicken", "A snake"], "answer": "A chicken", "explain": "Only birds have feathers."}
+   ]},
+   {"title": "My Body, Weather and Water", "questions": [
+    {"q": "Which part of the body do we use to see?", "options": ["Ears", "Eyes", "Nose", "Tongue"], "answer": "Eyes", "explain": "We see with our eyes."},
+    {"q": "Which part of the body do we use to hear?", "options": ["Ears", "Hands", "Eyes", "Feet"], "answer": "Ears", "explain": "We hear sounds with our ears."},
+    {"q": "How many senses do we have?", "options": ["2", "3", "5", "10"], "answer": "5", "explain": "Our 5 senses are sight, hearing, smell, taste and touch."},
+    {"q": "What happens to water when it is put in a freezer?", "options": ["It turns into ice", "It turns into milk", "It disappears", "It gets hot"], "answer": "It turns into ice", "explain": "Very cold water freezes and becomes solid ice."},
+    {"q": "What gives us light and heat during the day?", "options": ["The moon", "The sun", "The stars", "The clouds"], "answer": "The sun", "explain": "The sun gives the Earth light and heat."},
+    {"q": "When is the rainy season in Zambia?", "options": ["November to April", "May to July", "Only in August", "It never rains"], "answer": "November to April", "explain": "Most rain in Zambia falls between November and April."},
+    {"q": "Which part of the body pumps blood?", "options": ["The heart", "The stomach", "The knee", "The hair"], "answer": "The heart", "explain": "The heart pumps blood all around the body."},
+    {"q": "Which bone protects the brain?", "options": ["The skull", "The ribs", "The leg bone", "The finger bone"], "answer": "The skull", "explain": "The skull is a hard bone that keeps the brain safe."},
+    {"q": "What do we need to breathe in to stay alive?", "options": ["Air", "Sand", "Smoke", "Juice"], "answer": "Air", "explain": "We breathe in air through our nose and mouth into our lungs."},
+    {"q": "Which of these will a magnet pull?", "options": ["An iron nail", "A wooden spoon", "A plastic cup", "A piece of paper"], "answer": "An iron nail", "explain": "Magnets pull things made of iron and steel."}
+   ]}
   ]},
   {"id": "creative", "name": "Creative and Technology Studies", "icon": "🎨", "color": "#c2185b", "quizzes": [
+   {"title": "Art and Music", "questions": [
+    {"q": "What colour do you get when you mix red and yellow?", "options": ["Orange", "Green", "Purple", "Black"], "answer": "Orange", "explain": "Red and yellow mixed together make orange."},
+    {"q": "What colour do you get when you mix blue and yellow?", "options": ["Pink", "Green", "Brown", "White"], "answer": "Green", "explain": "Blue and yellow mixed together make green."},
+    {"q": "Which of these is a primary colour?", "options": ["Green", "Orange", "Red", "Purple"], "answer": "Red", "explain": "The primary colours are red, yellow and blue. All other colours can be mixed from them."},
+    {"q": "Which musical instrument do you hit with your hands or sticks?", "options": ["A drum", "A flute", "A whistle", "A trumpet"], "answer": "A drum", "explain": "Drums are played by hitting them."},
+    {"q": "A kalimba (thumb piano) is played with your...", "options": ["Thumbs", "Feet", "Elbows", "Teeth"], "answer": "Thumbs", "explain": "You pluck the metal keys of a kalimba with your thumbs."},
+    {"q": "What do we use to draw a straight line?", "options": ["A ruler", "A rubber", "A sharpener", "A crayon box"], "answer": "A ruler", "explain": "Run your pencil along the edge of a ruler to draw a straight line."},
+    {"q": "Which material is used to make traditional pots?", "options": ["Clay", "Glass", "Paper", "Metal wire"], "answer": "Clay", "explain": "Clay is soft when wet and becomes hard when it is fired."},
+    {"q": "A soft song sung to help a baby fall asleep is called a...", "options": ["Lullaby", "War song", "Jingle", "Chorus"], "answer": "Lullaby", "explain": "A lullaby is a gentle song for babies."},
+    {"q": "What is the name of Zambia's national anthem?", "options": ["Stand and Sing of Zambia, Proud and Free", "One Zambia One Nation", "Happy Birthday", "Africa Unite"], "answer": "Stand and Sing of Zambia, Proud and Free", "explain": "We sing 'Stand and Sing of Zambia, Proud and Free' at school assemblies."},
+    {"q": "Which material can be woven into baskets and mats?", "options": ["Reeds and grass", "Stones", "Glass", "Iron"], "answer": "Reeds and grass", "explain": "Reeds, grass and palm leaves are woven to make baskets and mats."}
+   ]},
+   {"title": "Tools, Food and Safety at Home", "questions": [
+    {"q": "Which tool do we use to cut cloth or paper?", "options": ["Scissors", "A hammer", "A hoe", "A spoon"], "answer": "Scissors", "explain": "Scissors cut cloth and paper. Always pass them handle first."},
+    {"q": "Which tool do we use to dig in the garden?", "options": ["A hoe", "A needle", "A ruler", "A pencil"], "answer": "A hoe", "explain": "A hoe breaks up the soil for planting."},
+    {"q": "Which tool do we use to knock in a nail?", "options": ["A hammer", "A paintbrush", "A fork", "A broom"], "answer": "A hammer", "explain": "A hammer drives nails into wood."},
+    {"q": "Nshima is cooked from...", "options": ["Mealie meal", "Rice", "Sugar", "Bread"], "answer": "Mealie meal", "explain": "Nshima is made from mealie meal, which is ground maize."},
+    {"q": "What should you do first before cooking or preparing food?", "options": ["Wash your hands", "Play football", "Feed the dog", "Sweep outside"], "answer": "Wash your hands", "explain": "Clean hands keep germs out of our food."},
+    {"q": "Beans, fish and eggs help our bodies to...", "options": ["Grow strong", "Feel sleepy", "Get dirty", "Become smaller"], "answer": "Grow strong", "explain": "These are body-building foods. They help us grow and repair our bodies."},
+    {"q": "Which of these is a vegetable?", "options": ["Cabbage", "Mango", "Banana", "Orange"], "answer": "Cabbage", "explain": "Cabbage, rape and tomatoes are vegetables. Mangoes and bananas are fruits."},
+    {"q": "How should you carry a knife?", "options": ["With the point facing down", "Running with it", "Waving it in the air", "Pointing at a friend"], "answer": "With the point facing down", "explain": "Walk slowly and keep the point facing down so nobody gets hurt."},
+    {"q": "What do we use a needle and thread for?", "options": ["Sewing", "Cooking", "Digging", "Painting"], "answer": "Sewing", "explain": "A needle and thread are used to sew and mend clothes."},
+    {"q": "Where should matches be kept?", "options": ["In a high, safe place away from small children", "On the floor", "In a child's pocket", "Next to the fire"], "answer": "In a high, safe place away from small children", "explain": "Matches can start fires, so keep them where small children cannot reach."}
+   ]}
   ]},
   {"id": "sp1", "name": "Special Paper One", "icon": "📝", "color": "#5d4037", "quizzes": [
+   {"title": "Odd One Out and Opposites", "questions": [
+    {"q": "Which is the odd one out? Dog, Cat, Goat, Mango", "options": ["Dog", "Cat", "Goat", "Mango"], "answer": "Mango", "explain": "Dog, cat and goat are animals. A mango is a fruit."},
+    {"q": "Which is the odd one out? Red, Blue, Chair, Green", "options": ["Red", "Blue", "Chair", "Green"], "answer": "Chair", "explain": "Red, blue and green are colours. A chair is furniture."},
+    {"q": "What is the opposite of hot?", "options": ["Warm", "Cold", "Big", "Fast"], "answer": "Cold", "explain": "Hot and cold are opposites."},
+    {"q": "What is the opposite of big?", "options": ["Small", "Tall", "Fat", "Long"], "answer": "Small", "explain": "Big and small are opposites."},
+    {"q": "What is the opposite of up?", "options": ["Over", "Down", "Top", "High"], "answer": "Down", "explain": "Up and down are opposites."},
+    {"q": "Which is the odd one out? Monday, Friday, March, Sunday", "options": ["Monday", "Friday", "March", "Sunday"], "answer": "March", "explain": "Monday, Friday and Sunday are days of the week. March is a month."},
+    {"q": "What is the opposite of happy?", "options": ["Glad", "Sad", "Funny", "Kind"], "answer": "Sad", "explain": "Happy and sad are opposites."},
+    {"q": "Which number is the odd one out? 2, 4, 6, 7", "options": ["2", "4", "6", "7"], "answer": "7", "explain": "2, 4 and 6 are even numbers. 7 is an odd number."},
+    {"q": "Which is the odd one out? Spoon, Fork, Knife, Ball", "options": ["Spoon", "Fork", "Knife", "Ball"], "answer": "Ball", "explain": "A spoon, fork and knife are used for eating. A ball is a toy."},
+    {"q": "What is the opposite of early?", "options": ["Late", "Soon", "Quick", "First"], "answer": "Late", "explain": "Early and late are opposites."}
+   ]},
+   {"title": "Patterns and Puzzles", "questions": [
+    {"q": "A bird lives in a nest. A person lives in a...", "options": ["House", "Cave", "Web", "Hole"], "answer": "House", "explain": "A nest is a bird's home, and a house is a person's home."},
+    {"q": "A puppy is a young dog. A calf is a young...", "options": ["Cow", "Cat", "Hen", "Goat"], "answer": "Cow", "explain": "A calf is a baby cow."},
+    {"q": "Which letter comes next? A, B, C, D, ...", "options": ["F", "E", "G", "Z"], "answer": "E", "explain": "These are letters of the alphabet in order, so E comes next."},
+    {"q": "Which letter comes next? A, C, E, G, ...", "options": ["H", "I", "J", "K"], "answer": "I", "explain": "The pattern skips one letter each time: A (b) C (d) E (f) G (h) I."},
+    {"q": "Which number comes next? 5, 10, 15, ...", "options": ["16", "20", "25", "30"], "answer": "20", "explain": "We are counting in fives, so after 15 comes 20."},
+    {"q": "Which word comes first in alphabetical order?", "options": ["Ball", "Apple", "Cat", "Dog"], "answer": "Apple", "explain": "Apple starts with A, which comes first in the alphabet."},
+    {"q": "Which day comes after Tuesday?", "options": ["Monday", "Wednesday", "Thursday", "Sunday"], "answer": "Wednesday", "explain": "Monday, Tuesday, Wednesday, Thursday..."},
+    {"q": "If today is Friday, what day was yesterday?", "options": ["Saturday", "Thursday", "Sunday", "Wednesday"], "answer": "Thursday", "explain": "The day before Friday is Thursday."},
+    {"q": "A glove goes on a hand. A sock goes on a...", "options": ["Foot", "Head", "Neck", "Ear"], "answer": "Foot", "explain": "We wear gloves on our hands and socks on our feet."},
+    {"q": "Which month comes after June?", "options": ["May", "July", "August", "January"], "answer": "July", "explain": "June is followed by July."}
+   ]}
   ]},
   {"id": "sport", "name": "Sport", "icon": "⚽", "color": "#00838f", "quizzes": [
+   {"title": "Games and Sports", "questions": [
+    {"q": "How many players does a football team have on the field?", "options": ["5", "7", "11", "15"], "answer": "11", "explain": "Each football team plays with 11 players, including the goalkeeper."},
+    {"q": "What is the nickname of Zambia's men's national football team?", "options": ["Chipolopolo", "Super Eagles", "Bafana Bafana", "Flames"], "answer": "Chipolopolo", "explain": "Chipolopolo means 'Copper Bullets'."},
+    {"q": "What is the nickname of Zambia's women's national football team?", "options": ["Copper Queens", "Golden Girls", "Lionesses", "Super Falcons"], "answer": "Copper Queens", "explain": "The women's team is called the Copper Queens."},
+    {"q": "In which year did Zambia win the Africa Cup of Nations?", "options": ["1964", "2000", "2012", "2020"], "answer": "2012", "explain": "Zambia won the Africa Cup of Nations in 2012."},
+    {"q": "Which player is allowed to touch the ball with their hands in football?", "options": ["The goalkeeper", "The captain", "The striker", "Every player"], "answer": "The goalkeeper", "explain": "Only the goalkeeper may use hands, and only inside their own penalty area."},
+    {"q": "In netball, what are you NOT allowed to do while holding the ball?", "options": ["Run with it", "Pass it", "Shoot it", "Catch it"], "answer": "Run with it", "explain": "In netball you must stop and pass or shoot. You cannot run with the ball."},
+    {"q": "Which sport uses a bat and a ball?", "options": ["Cricket", "Football", "Swimming", "Netball"], "answer": "Cricket", "explain": "Cricket players hit the ball with a bat."},
+    {"q": "How many rings are on the Olympic flag?", "options": ["3", "4", "5", "6"], "answer": "5", "explain": "The 5 rings stand for the continents taking part in the Olympic Games."},
+    {"q": "A race where runners pass a baton to the next runner is called a...", "options": ["Relay race", "Sack race", "Marathon", "High jump"], "answer": "Relay race", "explain": "In a relay, each runner carries the baton and passes it on."},
+    {"q": "How many players does a netball team have on the court?", "options": ["5", "7", "9", "11"], "answer": "7", "explain": "A netball team has 7 players on the court."}
+   ]},
+   {"title": "Healthy and Safe Play", "questions": [
+    {"q": "What should you do before playing a sport?", "options": ["Warm up", "Eat a big meal", "Go to sleep", "Sit still"], "answer": "Warm up", "explain": "Warming up gets your muscles ready and helps prevent injuries."},
+    {"q": "What is the best drink when you are playing and sweating?", "options": ["Clean water", "Fizzy drink", "Nothing at all", "Very sweet tea"], "answer": "Clean water", "explain": "Water replaces the water your body loses when you sweat."},
+    {"q": "Exercise makes your heart and muscles...", "options": ["Strong", "Weak", "Sleepy", "Smaller"], "answer": "Strong", "explain": "Regular exercise keeps your heart and muscles strong."},
+    {"q": "What should players do at the end of a match?", "options": ["Shake hands", "Shout at each other", "Run away", "Hide the ball"], "answer": "Shake hands", "explain": "Shaking hands shows good sportsmanship, whether you win or lose."},
+    {"q": "If a friend gets hurt while playing, what should you do?", "options": ["Tell a teacher or adult", "Laugh", "Keep playing", "Walk home"], "answer": "Tell a teacher or adult", "explain": "An adult can help and give first aid."},
+    {"q": "Which game uses a long rope that you jump over?", "options": ["Skipping", "Chess", "Swimming", "Darts"], "answer": "Skipping", "explain": "Skipping is fun and makes your legs strong."},
+    {"q": "What should you wear on your feet for running games?", "options": ["Sports shoes", "High heels", "Gumboots", "Slippers"], "answer": "Sports shoes", "explain": "Sports shoes (takkies) protect your feet and stop you slipping."},
+    {"q": "Which is a traditional Zambian game played with seeds or stones in rows of holes?", "options": ["Nsolo", "Chess", "Ludo", "Snakes and Ladders"], "answer": "Nsolo", "explain": "Nsolo is played on a board or in holes dug in the ground."},
+    {"q": "What happens to your heartbeat when you run fast?", "options": ["It beats faster", "It stops", "It beats slower", "Nothing"], "answer": "It beats faster", "explain": "Your heart beats faster to send more blood and air to your muscles."},
+    {"q": "Why is it good to take turns when playing games?", "options": ["So everyone gets a fair chance", "So you can win every time", "So the game ends quickly", "It is not good"], "answer": "So everyone gets a fair chance", "explain": "Taking turns is fair and makes games fun for everyone."}
+   ]}
   ]}
  ]
 }
