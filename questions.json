@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "updated": "2026-12-10",
+ "message": "",
+ "subjects": [
+  {"id": "math", "name": "Mental Maths", "icon": "🧮", "color": "#f57c00", "quizzes": [
+   {"title": "Adding and Taking Away", "questions": [
+    {"q": "What is 8 + 7?", "options": ["14", "15", "16", "13"], "answer": "15", "explain": "8 + 2 makes 10, and 5 more makes 15."},
+    {"q": "What is 20 - 6?", "options": ["16", "13", "14", "26"], "answer": "14", "explain": "Count back 6 from 20: 19, 18, 17, 16, 15, 14."},
+    {"q": "What is 35 + 10?", "options": ["36", "45", "25", "55"], "answer": "45", "explain": "Adding 10 makes the tens go up by one: 35 becomes 45."},
+    {"q": "What is 50 - 20?", "options": ["30", "70", "20", "40"], "answer": "30", "explain": "5 tens take away 2 tens leaves 3 tens, which is 30."},
+    {"q": "What is 9 + 9?", "options": ["17", "19", "18", "99"], "answer": "18", "explain": "Double 9 is 18."},
+    {"q": "What is 46 + 3?", "options": ["49", "43", "76", "50"], "answer": "49", "explain": "6 ones and 3 ones make 9 ones, so 46 + 3 = 49."},
+    {"q": "What is 100 - 50?", "options": ["150", "40", "60", "50"], "answer": "50", "explain": "Half of 100 is 50, so 100 - 50 = 50."},
+    {"q": "What is 12 + 12?", "options": ["22", "24", "14", "21"], "answer": "24", "explain": "Double 12 is 24."},
+    {"q": "Mwila had 15 mangoes and ate 4. How many are left?", "options": ["19", "10", "11", "12"], "answer": "11", "explain": "15 take away 4 leaves 11 mangoes."},
+    {"q": "What number comes next? 10, 20, 30, ...", "options": ["31", "40", "50", "35"], "answer": "40", "explain": "We are counting in tens, so after 30 comes 40."}
+   ]},
+   {"title": "Times Tables and Money", "questions": [
+    {"q": "What is 2 × 5?", "options": ["7", "10", "25", "12"], "answer": "10", "explain": "2 groups of 5 make 10."},
+    {"q": "What is 3 × 4?", "options": ["12", "7", "34", "16"], "answer": "12", "explain": "3 groups of 4 is 4 + 4 + 4 = 12."},
+    {"q": "What is 5 × 5?", "options": ["10", "20", "25", "55"], "answer": "25", "explain": "5 groups of 5 make 25."},
+    {"q": "What is 10 × 6?", "options": ["16", "60", "106", "66"], "answer": "60", "explain": "Any number times 10 gets a zero on the end: 6 becomes 60."},
+    {"q": "Share 8 sweets equally between 2 children. How many does each child get?", "options": ["6", "10", "4", "2"], "answer": "4", "explain": "8 shared into 2 equal groups is 4 each."},
+    {"q": "How many ngwee make 1 Kwacha?", "options": ["10", "50", "1000", "100"], "answer": "100", "explain": "100 ngwee make 1 Kwacha."},
+    {"q": "A pencil costs K3. How much do 2 pencils cost?", "options": ["K5", "K6", "K32", "K1"], "answer": "K6", "explain": "K3 + K3 = K6."},
+    {"q": "Chanda has K10 and buys a bun for K4. How much change does she get?", "options": ["K14", "K4", "K6", "K5"], "answer": "K6", "explain": "K10 take away K4 leaves K6."},
+    {"q": "What is half of 20?", "options": ["10", "5", "15", "40"], "answer": "10", "explain": "Half means 2 equal parts. 20 split in two is 10 and 10."},
+    {"q": "A chicken has 2 legs. How many legs do 4 chickens have?", "options": ["6", "4", "8", "10"], "answer": "8", "explain": "4 × 2 = 8 legs."}
+   ]}
+  ]},
+  {"id": "geo", "name": "Geography: Zambia and the World", "icon": "🌍", "color": "#2e7d32", "quizzes": [
+   {"title": "My Country Zambia", "questions": [
+    {"q": "What is the capital city of Zambia?", "options": ["Ndola", "Kitwe", "Lusaka", "Livingstone"], "answer": "Lusaka", "explain": "Lusaka is the capital city of Zambia."},
+    {"q": "How many provinces does Zambia have?", "options": ["8", "9", "10", "12"], "answer": "10", "explain": "Zambia has 10 provinces. Muchinga is the newest one."},
+    {"q": "What is the money used in Zambia called?", "options": ["Rand", "Kwacha", "Shilling", "Dollar"], "answer": "Kwacha", "explain": "Zambia uses the Kwacha. 1 Kwacha is 100 ngwee."},
+    {"q": "Which big waterfall is found on the Zambezi River near Livingstone?", "options": ["Kalambo Falls", "Victoria Falls", "Ngonye Falls", "Lumangwe Falls"], "answer": "Victoria Falls", "explain": "Victoria Falls is also called Mosi-oa-Tunya, 'the smoke that thunders'."},
+    {"q": "Which bird is on the Zambian flag?", "options": ["A fish eagle", "A chicken", "A parrot", "An owl"], "answer": "A fish eagle", "explain": "The orange fish eagle on the flag stands for freedom."},
+    {"q": "When does Zambia celebrate Independence Day?", "options": ["1 January", "25 May", "24 October", "25 December"], "answer": "24 October", "explain": "Zambia became independent on 24 October 1964."},
+    {"q": "Who was the first President of Zambia?", "options": ["Kenneth Kaunda", "Levy Mwanawasa", "Frederick Chiluba", "Michael Sata"], "answer": "Kenneth Kaunda", "explain": "Dr Kenneth Kaunda was Zambia's first President, from 1964."},
+    {"q": "Which province is famous for copper mining?", "options": ["Western", "Copperbelt", "Eastern", "Luapula"], "answer": "Copperbelt", "explain": "The Copperbelt is named after the copper that is mined there."},
+    {"q": "Lake Kariba was made by building what across the Zambezi River?", "options": ["A bridge", "A dam", "A road", "A railway"], "answer": "A dam", "explain": "The Kariba Dam holds back the water and makes electricity."},
+    {"q": "Zambia has no sea coast. A country like this is called...", "options": ["An island", "Landlocked", "A desert", "A peninsula"], "answer": "Landlocked", "explain": "Zambia is landlocked. It is surrounded by land and 8 neighbouring countries."}
+   ]},
+   {"title": "Our World and Maps", "questions": [
+    {"q": "How many continents are there in the world?", "options": ["5", "6", "7", "10"], "answer": "7", "explain": "The 7 continents are Africa, Asia, Europe, North America, South America, Australia (Oceania) and Antarctica."},
+    {"q": "On which continent is Zambia?", "options": ["Asia", "Europe", "Africa", "South America"], "answer": "Africa", "explain": "Zambia is in southern Africa."},
+    {"q": "Which is the biggest continent?", "options": ["Africa", "Asia", "Europe", "Antarctica"], "answer": "Asia", "explain": "Asia is the largest continent in size and in number of people."},
+    {"q": "Which is the biggest ocean?", "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"], "answer": "Pacific Ocean", "explain": "The Pacific Ocean is the largest and deepest ocean."},
+    {"q": "On most maps, which direction is at the top?", "options": ["South", "North", "East", "West"], "answer": "North", "explain": "Maps usually have North at the top. Look for the arrow marked N."},
+    {"q": "The sun rises in the...", "options": ["East", "West", "North", "South"], "answer": "East", "explain": "The sun rises in the East and sets in the West."},
+    {"q": "What part of a map tells you what the symbols mean?", "options": ["The title", "The key", "The scale", "The border"], "answer": "The key", "explain": "The key (or legend) explains the symbols and colours on a map."},
+    {"q": "What is the imaginary line around the middle of the Earth called?", "options": ["The border", "The Equator", "The river", "The road"], "answer": "The Equator", "explain": "The Equator divides the Earth into a northern half and a southern half."},
+    {"q": "What shape is the Earth?", "options": ["Flat like a plate", "Round like a ball", "Square like a box", "Long like a stick"], "answer": "Round like a ball", "explain": "The Earth is round like a ball. A globe is a model of the Earth."},
+    {"q": "Which is the coldest continent, covered in ice?", "options": ["Africa", "Australia", "Antarctica", "Asia"], "answer": "Antarctica", "explain": "Antarctica is at the South Pole and is covered in thick ice."}
+   ]}
+  ]},
+  {"id": "hygiene", "name": "Hygiene", "icon": "🧼", "color": "#0277bd", "quizzes": [
+   {"title": "Keeping My Body Clean", "questions": [
+    {"q": "When should you wash your hands?", "options": ["Only on Sundays", "After using the toilet", "Only when they look dirty", "Never"], "answer": "After using the toilet", "explain": "Always wash your hands after the toilet and before eating."},
+    {"q": "What should you use to wash your hands?", "options": ["Soap and clean water", "Only cold water", "Sand", "Your shirt"], "answer": "Soap and clean water", "explain": "Soap and clean running water wash germs away."},
+    {"q": "How many times a day should you brush your teeth?", "options": ["Once a week", "Two times", "Never", "Ten times"], "answer": "Two times", "explain": "Brush in the morning and before bed to keep teeth strong."},
+    {"q": "Why should we cut our fingernails short?", "options": ["To look taller", "So dirt and germs do not hide under them", "To run faster", "To sleep better"], "answer": "So dirt and germs do not hide under them", "explain": "Dirt and germs can hide under long nails and get into our food."},
+    {"q": "When you cough or sneeze, you should cover your mouth with...", "options": ["Your hand on the food", "Nothing", "Your elbow or a tissue", "Your friend's jersey"], "answer": "Your elbow or a tissue", "explain": "Coughing into your elbow or a tissue stops germs spreading."},
+    {"q": "How often should you bath?", "options": ["Every day", "Once a month", "Only at Christmas", "Never"], "answer": "Every day", "explain": "Bathing every day keeps your skin clean and healthy."},
+    {"q": "Which of these should you NOT share with others?", "options": ["A storybook", "A football", "Your toothbrush", "A smile"], "answer": "Your toothbrush", "explain": "Toothbrushes and towels carry germs, so keep your own."},
+    {"q": "Why should we wear shoes or sandals when going to the toilet or latrine?", "options": ["To protect our feet from germs and worms", "To make noise", "To look smart", "To walk slowly"], "answer": "To protect our feet from germs and worms", "explain": "Some worms and germs can enter the body through bare feet."},
+    {"q": "What helps keep your hair clean?", "options": ["Washing and combing it", "Putting mud in it", "Never touching it", "Cutting it every day"], "answer": "Washing and combing it", "explain": "Washing and combing keeps hair clean and free from lice."},
+    {"q": "How long should you scrub your hands with soap?", "options": ["1 second", "About 20 seconds", "1 hour", "No time at all"], "answer": "About 20 seconds", "explain": "Scrub for about 20 seconds, about as long as singing 'Happy Birthday' twice."}
+   ]},
+   {"title": "Clean Home, Food and Water", "questions": [
+    {"q": "How can we make drinking water safe?", "options": ["Boil it", "Add sugar", "Leave it in the sun uncovered", "Stir it with a stick"], "answer": "Boil it", "explain": "Boiling water kills germs. Chlorine also makes water safe."},
+    {"q": "Why should we cover food?", "options": ["To keep flies and dust away", "To make it hot", "To hide it from parents", "To make it grow"], "answer": "To keep flies and dust away", "explain": "Flies carry germs from rubbish and toilets onto our food."},
+    {"q": "What should we do with fruit before eating it?", "options": ["Wash it", "Throw it", "Put it on the floor", "Leave it in the sun"], "answer": "Wash it", "explain": "Washing fruit removes dirt and germs."},
+    {"q": "Where should rubbish go?", "options": ["In the river", "In a bin or rubbish pit", "On the road", "Under the bed"], "answer": "In a bin or rubbish pit", "explain": "Putting rubbish in a bin or pit keeps our home and school clean."},
+    {"q": "Which insect spreads malaria?", "options": ["Butterfly", "Bee", "Mosquito", "Ant"], "answer": "Mosquito", "explain": "A mosquito bite can give a person malaria."},
+    {"q": "What should we sleep under to stop mosquito bites?", "options": ["A table", "A mosquito net", "A tree", "An umbrella"], "answer": "A mosquito net", "explain": "A treated mosquito net protects you from malaria at night."},
+    {"q": "Which illness can come from dirty water and dirty hands?", "options": ["Cholera", "A broken arm", "A sunburn", "A toothache"], "answer": "Cholera", "explain": "Cholera spreads through dirty water and food. Clean water and handwashing help stop it."},
+    {"q": "Why should we not leave water standing in old tins and tyres?", "options": ["Mosquitoes lay their eggs in it", "It makes the tins heavy", "Birds will drink it all", "It turns into juice"], "answer": "Mosquitoes lay their eggs in it", "explain": "Mosquitoes breed in still water, so empty old containers."},
+    {"q": "What should you do after playing outside and before eating?", "options": ["Wash your hands", "Eat straight away", "Lick your fingers", "Wipe hands on the floor"], "answer": "Wash your hands", "explain": "Hands pick up germs while playing, so wash them before you eat."},
+    {"q": "Why do we wash our clothes?", "options": ["To remove dirt, sweat and germs", "To make them smaller", "To change their colour", "Because they are hungry"], "answer": "To remove dirt, sweat and germs", "explain": "Clean clothes keep our skin healthy and help us smell fresh."}
+   ]}
+  ]},
+  {"id": "news", "name": "News and Current Affairs", "icon": "📰", "color": "#455a64", "quizzes": [
+   {"title": "Days We Celebrate", "questions": [
+    {"q": "On which day is Zambia's Independence Day?", "options": ["24 October", "25 December", "1 May", "12 March"], "answer": "24 October", "explain": "Zambia became independent on 24 October 1964."},
+    {"q": "Which day is Africa Day (Africa Freedom Day)?", "options": ["25 May", "1 January", "8 March", "24 October"], "answer": "25 May", "explain": "Africa Day on 25 May remembers the founding of the Organisation of African Unity in 1963."},
+    {"q": "Which day is Youth Day in Zambia?", "options": ["12 March", "25 May", "1 July", "24 October"], "answer": "12 March", "explain": "Youth Day is on 12 March."},
+    {"q": "Which day is International Women's Day?", "options": ["8 March", "1 May", "12 March", "25 December"], "answer": "8 March", "explain": "Women's Day is celebrated around the world on 8 March."},
+    {"q": "Which day is Labour Day?", "options": ["1 May", "25 May", "1 August", "1 January"], "answer": "1 May", "explain": "Labour Day on 1 May celebrates workers."},
+    {"q": "Which holiday celebrates people who grow our food?", "options": ["Farmers' Day", "Youth Day", "Africa Day", "New Year's Day"], "answer": "Farmers' Day", "explain": "Farmers' Day is on the first Monday of August, near the Agricultural Show."},
+    {"q": "Christmas Day is on...", "options": ["25 December", "24 October", "1 January", "25 May"], "answer": "25 December", "explain": "Christmas Day is on 25 December."},
+    {"q": "What do we celebrate on 1 January?", "options": ["New Year's Day", "Independence Day", "Youth Day", "Labour Day"], "answer": "New Year's Day", "explain": "1 January is the first day of the new year."},
+    {"q": "Heroes Day and Unity Day are celebrated in which month?", "options": ["July", "March", "October", "December"], "answer": "July", "explain": "Heroes Day is the first Monday of July and Unity Day is the next day."},
+    {"q": "How many months are there in a year?", "options": ["12", "10", "7", "52"], "answer": "12", "explain": "A year has 12 months, from January to December."}
+   ]}
+  ]},
+  {"id": "science", "name": "Science", "icon": "🔬", "color": "#6a1b9a", "quizzes": [
+  ]},
+  {"id": "creative", "name": "Creative and Technology Studies", "icon": "🎨", "color": "#c2185b", "quizzes": [
+  ]},
+  {"id": "sp1", "name": "Special Paper One", "icon": "📝", "color": "#5d4037", "quizzes": [
+  ]},
+  {"id": "sport", "name": "Sport", "icon": "⚽", "color": "#00838f", "quizzes": [
+  ]}
+ ]
+}
